@@ -18,6 +18,5 @@ The project aims to design and implement a database for managing hotel informati
 - RAKI MERIEM 
 - REDOUANI CICILIA
 - BAHRI AFAF 
-- Member 5
 
 **Academic Year:** 2026–2027
